@@ -1,0 +1,647 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02AED70AA1D55EF05BFC0D8A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6216AFAF28F61009F0AFCABB /* SettingsView.swift */; };
+		084ECF7B0F33B7C9F319E32D /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60E33E312358498D79085080 /* WaveformView.swift */; };
+		09367DF0BCB38795C4C252E5 /* JournalRecorderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB16298D87D341449EF7EE7C /* JournalRecorderApp.swift */; };
+		1E1BE84D45429104AD2E0856 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6216AFAF28F61009F0AFCABB /* SettingsView.swift */; };
+		23D57B1696AFF8948169ED91 /* SummaryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B70182F3459FC095E7039E /* SummaryListView.swift */; };
+		35A47CE7D013A9AA4F5C1380 /* EntryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C9D115A531420DF3FEACF6D /* EntryRowView.swift */; };
+		3882F20077B8D3145C4A0B17 /* BulletEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E41E38C95147642EF882E8 /* BulletEditorView.swift */; };
+		4034B15696FFEE01F08096D7 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60E33E312358498D79085080 /* WaveformView.swift */; };
+		41594FB50D68F784EB76592E /* TagChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB68F67A176C8AEBF069DEC5 /* TagChipView.swift */; };
+		47479B314D89A633F623B7CD /* RecordingPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53E456BFACB6923C732CF7A0 /* RecordingPanelView.swift */; };
+		5A7E8B2B9B655B084FF59F16 /* RecordingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3340DE09E25F1471AE332E2C /* RecordingView.swift */; };
+		7096D21D0D6C32FB7D370FBA /* BulletEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E41E38C95147642EF882E8 /* BulletEditorView.swift */; };
+		71A46F6364B69C92933990B3 /* TagChipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB68F67A176C8AEBF069DEC5 /* TagChipView.swift */; };
+		7343645555DCB12AECADAF09 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 475B5BD591503E7AF90FE8B4 /* EntryDetailView.swift */; };
+		8AA081D2E5165846D3AF57E6 /* JournalRecorderMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DF2D94AF25FA9E9D7650140 /* JournalRecorderMacApp.swift */; };
+		9DAC16498373D3335F653980 /* MediaThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000C70B6A37734838CDD6CE2 /* MediaThumbnailView.swift */; };
+		AE763D9C55BF56F3C382CEF1 /* JournalCore in Frameworks */ = {isa = PBXBuildFile; productRef = 66DF08EEEA0FBAA37BD37EE2 /* JournalCore */; };
+		B432939CA6642C707DB1AE43 /* macOSContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CF2F31E276442458B82DE99 /* macOSContentView.swift */; };
+		C3C557275E61E753D7294AF5 /* JournalCore in Frameworks */ = {isa = PBXBuildFile; productRef = 43493298A167B64280380D01 /* JournalCore */; };
+		D39277D15123E30CDC0C1E0D /* JournalCore in Frameworks */ = {isa = PBXBuildFile; productRef = 370D6340297C7C2B8FDF960C /* JournalCore */; };
+		D86962AD5EEC05350B3797DD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E0E6852483A82BD4A24CA18 /* ContentView.swift */; };
+		DD302B196AFB1312C4F97522 /* EntryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C9D115A531420DF3FEACF6D /* EntryRowView.swift */; };
+		EA480C6F77E70471AF43D201 /* macOSSidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7778B666DDB00C0A01240D7E /* macOSSidebarView.swift */; };
+		EC320C826814A12D7478AA32 /* MediaThumbnailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000C70B6A37734838CDD6CE2 /* MediaThumbnailView.swift */; };
+		F69B061069B1302BDE59FBE0 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 475B5BD591503E7AF90FE8B4 /* EntryDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000C70B6A37734838CDD6CE2 /* MediaThumbnailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaThumbnailView.swift; sourceTree = "<group>"; };
+		0CE51B42C4FDF54BDFAABCCA /* JournalRecorderMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JournalRecorderMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0CF2F31E276442458B82DE99 /* macOSContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macOSContentView.swift; sourceTree = "<group>"; };
+		1C9D115A531420DF3FEACF6D /* EntryRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryRowView.swift; sourceTree = "<group>"; };
+		2E0E6852483A82BD4A24CA18 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3340DE09E25F1471AE332E2C /* RecordingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingView.swift; sourceTree = "<group>"; };
+		3DF2D94AF25FA9E9D7650140 /* JournalRecorderMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalRecorderMacApp.swift; sourceTree = "<group>"; };
+		475B5BD591503E7AF90FE8B4 /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		50E41E38C95147642EF882E8 /* BulletEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulletEditorView.swift; sourceTree = "<group>"; };
+		53E456BFACB6923C732CF7A0 /* RecordingPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingPanelView.swift; sourceTree = "<group>"; };
+		60E33E312358498D79085080 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		6216AFAF28F61009F0AFCABB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		72BE22AAA3BC2D5DD134B4F1 /* JournalRecorder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JournalRecorder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7778B666DDB00C0A01240D7E /* macOSSidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macOSSidebarView.swift; sourceTree = "<group>"; };
+		8A2B44C9AAD7C51A66A59CE4 /* JournalRecorderMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JournalRecorderMac.entitlements; sourceTree = "<group>"; };
+		91B70182F3459FC095E7039E /* SummaryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryListView.swift; sourceTree = "<group>"; };
+		A514017E6E07FE61E89A0C5C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AB68F67A176C8AEBF069DEC5 /* TagChipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagChipView.swift; sourceTree = "<group>"; };
+		B4A978BC93441F429337E1D4 /* JournalCore */ = {isa = PBXFileReference; lastKnownFileType = folder; path = JournalCore; sourceTree = SOURCE_ROOT; };
+		BB16298D87D341449EF7EE7C /* JournalRecorderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalRecorderApp.swift; sourceTree = "<group>"; };
+		E3231B6577112E4B2E88FED9 /* JournalCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JournalCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F61237B60FCC09F44B80812F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1F0AC0C7E5DF8604D2AC44A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE763D9C55BF56F3C382CEF1 /* JournalCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A85ABF2EF58BACA5615968BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D39277D15123E30CDC0C1E0D /* JournalCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4505FD72F82DCD4C1512017 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3C557275E61E753D7294AF5 /* JournalCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0102C63C3EAFB7FB7146831B /* JournalCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = JournalCoreTests;
+			sourceTree = "<group>";
+		};
+		0CF30C1A59F1BC9908E8068A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E3231B6577112E4B2E88FED9 /* JournalCoreTests.xctest */,
+				72BE22AAA3BC2D5DD134B4F1 /* JournalRecorder.app */,
+				0CE51B42C4FDF54BDFAABCCA /* JournalRecorderMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		17572EE9FA15DF2D72D60091 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				F61237B60FCC09F44B80812F /* Info.plist */,
+				8A2B44C9AAD7C51A66A59CE4 /* JournalRecorderMac.entitlements */,
+				3DF2D94AF25FA9E9D7650140 /* JournalRecorderMacApp.swift */,
+				7F3B2C303195404CFE038491 /* Views */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		26893EBAC6A8F96AFBA078E0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2E0E6852483A82BD4A24CA18 /* ContentView.swift */,
+				F63EA114A940EE4EF847FF90 /* Entries */,
+				93E96508FEAF4FABEB2963CE /* Recording */,
+				A92C5B4893305B586B114099 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4EC92DF743D7655482E7A74C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0102C63C3EAFB7FB7146831B /* JournalCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		7F3B2C303195404CFE038491 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0CF2F31E276442458B82DE99 /* macOSContentView.swift */,
+				7778B666DDB00C0A01240D7E /* macOSSidebarView.swift */,
+				53E456BFACB6923C732CF7A0 /* RecordingPanelView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		91BFC99DD2FC34CB6AFF8ED3 /* JournalCore */ = {
+			isa = PBXGroup;
+			children = (
+				4EC92DF743D7655482E7A74C /* Tests */,
+			);
+			path = JournalCore;
+			sourceTree = "<group>";
+		};
+		93E96508FEAF4FABEB2963CE /* Recording */ = {
+			isa = PBXGroup;
+			children = (
+				3340DE09E25F1471AE332E2C /* RecordingView.swift */,
+				60E33E312358498D79085080 /* WaveformView.swift */,
+			);
+			path = Recording;
+			sourceTree = "<group>";
+		};
+		A92C5B4893305B586B114099 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				6216AFAF28F61009F0AFCABB /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		B707D27DF4FB32685CC45D1D = {
+			isa = PBXGroup;
+			children = (
+				EC36AACEBACD6592C62DC40C /* iOS */,
+				91BFC99DD2FC34CB6AFF8ED3 /* JournalCore */,
+				17572EE9FA15DF2D72D60091 /* macOS */,
+				CB6B2E4EC471175FAC97CF18 /* Packages */,
+				0CF30C1A59F1BC9908E8068A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CB6B2E4EC471175FAC97CF18 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				B4A978BC93441F429337E1D4 /* JournalCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		EC36AACEBACD6592C62DC40C /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A514017E6E07FE61E89A0C5C /* Info.plist */,
+				BB16298D87D341449EF7EE7C /* JournalRecorderApp.swift */,
+				26893EBAC6A8F96AFBA078E0 /* Views */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		F63EA114A940EE4EF847FF90 /* Entries */ = {
+			isa = PBXGroup;
+			children = (
+				50E41E38C95147642EF882E8 /* BulletEditorView.swift */,
+				475B5BD591503E7AF90FE8B4 /* EntryDetailView.swift */,
+				1C9D115A531420DF3FEACF6D /* EntryRowView.swift */,
+				000C70B6A37734838CDD6CE2 /* MediaThumbnailView.swift */,
+				91B70182F3459FC095E7039E /* SummaryListView.swift */,
+				AB68F67A176C8AEBF069DEC5 /* TagChipView.swift */,
+			);
+			path = Entries;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		503642AA3EB8324FEC20D0B5 /* JournalRecorderMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DEBBED04B2CF3722EEA2D187 /* Build configuration list for PBXNativeTarget "JournalRecorderMac" */;
+			buildPhases = (
+				6B65A317D885AAEA272FE048 /* Sources */,
+				E4505FD72F82DCD4C1512017 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JournalRecorderMac;
+			packageProductDependencies = (
+				43493298A167B64280380D01 /* JournalCore */,
+			);
+			productName = JournalRecorderMac;
+			productReference = 0CE51B42C4FDF54BDFAABCCA /* JournalRecorderMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B8132E1E0E555E91C79931FE /* JournalRecorder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 063E6ACC470E38C2A51E6743 /* Build configuration list for PBXNativeTarget "JournalRecorder" */;
+			buildPhases = (
+				87579DF976B5587888F24806 /* Sources */,
+				A85ABF2EF58BACA5615968BA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JournalRecorder;
+			packageProductDependencies = (
+				370D6340297C7C2B8FDF960C /* JournalCore */,
+			);
+			productName = JournalRecorder;
+			productReference = 72BE22AAA3BC2D5DD134B4F1 /* JournalRecorder.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DB5DCF9D2C2CB9BCCFB72CFD /* JournalCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D770871F72275A0AC9D64DF6 /* Build configuration list for PBXNativeTarget "JournalCoreTests" */;
+			buildPhases = (
+				A416BB7FA7FAA0525D6C42E1 /* Sources */,
+				1F0AC0C7E5DF8604D2AC44A3 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JournalCoreTests;
+			packageProductDependencies = (
+				66DF08EEEA0FBAA37BD37EE2 /* JournalCore */,
+			);
+			productName = JournalCoreTests;
+			productReference = E3231B6577112E4B2E88FED9 /* JournalCoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		486D2EDF44C82330474310BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = FF3D44EEEAAB7DEDCC5DCAAB /* Build configuration list for PBXProject "JournalRecorder" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B707D27DF4FB32685CC45D1D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D583F53A9DA438C04BBF045F /* XCLocalSwiftPackageReference "JournalCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0CF30C1A59F1BC9908E8068A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DB5DCF9D2C2CB9BCCFB72CFD /* JournalCoreTests */,
+				B8132E1E0E555E91C79931FE /* JournalRecorder */,
+				503642AA3EB8324FEC20D0B5 /* JournalRecorderMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B65A317D885AAEA272FE048 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3882F20077B8D3145C4A0B17 /* BulletEditorView.swift in Sources */,
+				7343645555DCB12AECADAF09 /* EntryDetailView.swift in Sources */,
+				35A47CE7D013A9AA4F5C1380 /* EntryRowView.swift in Sources */,
+				8AA081D2E5165846D3AF57E6 /* JournalRecorderMacApp.swift in Sources */,
+				EC320C826814A12D7478AA32 /* MediaThumbnailView.swift in Sources */,
+				47479B314D89A633F623B7CD /* RecordingPanelView.swift in Sources */,
+				1E1BE84D45429104AD2E0856 /* SettingsView.swift in Sources */,
+				41594FB50D68F784EB76592E /* TagChipView.swift in Sources */,
+				4034B15696FFEE01F08096D7 /* WaveformView.swift in Sources */,
+				B432939CA6642C707DB1AE43 /* macOSContentView.swift in Sources */,
+				EA480C6F77E70471AF43D201 /* macOSSidebarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87579DF976B5587888F24806 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7096D21D0D6C32FB7D370FBA /* BulletEditorView.swift in Sources */,
+				D86962AD5EEC05350B3797DD /* ContentView.swift in Sources */,
+				F69B061069B1302BDE59FBE0 /* EntryDetailView.swift in Sources */,
+				DD302B196AFB1312C4F97522 /* EntryRowView.swift in Sources */,
+				09367DF0BCB38795C4C252E5 /* JournalRecorderApp.swift in Sources */,
+				9DAC16498373D3335F653980 /* MediaThumbnailView.swift in Sources */,
+				5A7E8B2B9B655B084FF59F16 /* RecordingView.swift in Sources */,
+				02AED70AA1D55EF05BFC0D8A /* SettingsView.swift in Sources */,
+				23D57B1696AFF8948169ED91 /* SummaryListView.swift in Sources */,
+				71A46F6364B69C92933990B3 /* TagChipView.swift in Sources */,
+				084ECF7B0F33B7C9F319E32D /* WaveformView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A416BB7FA7FAA0525D6C42E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		637138985A996C2CF56206DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/JournalRecorderMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.journalrecorder.mac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		83CB7459E80E7EEDE875D7D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = VU49Z5M75M;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Journal Recorder needs microphone access to record your thoughts.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liuelma.journalrecorder;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		964BAAE196E9486DE573462B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.journalrecorder.JournalCoreTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A213D809323C856F252D8A76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A6793C2CC463C75B0D8D1A97 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = VU49Z5M75M;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = iOS/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Journal Recorder needs microphone access to record your thoughts.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.liuelma.journalrecorder;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B913500A88D894D2A4CC293A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.journalrecorder.JournalCoreTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C2EC19411C475E2251B8CF71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F8C763072647A7A2F469AE62 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = macOS/JournalRecorderMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.journalrecorder.mac;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		063E6ACC470E38C2A51E6743 /* Build configuration list for PBXNativeTarget "JournalRecorder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A6793C2CC463C75B0D8D1A97 /* Debug */,
+				83CB7459E80E7EEDE875D7D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D770871F72275A0AC9D64DF6 /* Build configuration list for PBXNativeTarget "JournalCoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B913500A88D894D2A4CC293A /* Debug */,
+				964BAAE196E9486DE573462B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DEBBED04B2CF3722EEA2D187 /* Build configuration list for PBXNativeTarget "JournalRecorderMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F8C763072647A7A2F469AE62 /* Debug */,
+				637138985A996C2CF56206DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF3D44EEEAAB7DEDCC5DCAAB /* Build configuration list for PBXProject "JournalRecorder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2EC19411C475E2251B8CF71 /* Debug */,
+				A213D809323C856F252D8A76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		D583F53A9DA438C04BBF045F /* XCLocalSwiftPackageReference "JournalCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = JournalCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		370D6340297C7C2B8FDF960C /* JournalCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JournalCore;
+		};
+		43493298A167B64280380D01 /* JournalCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JournalCore;
+		};
+		66DF08EEEA0FBAA37BD37EE2 /* JournalCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = JournalCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 486D2EDF44C82330474310BD /* Project object */;
+}

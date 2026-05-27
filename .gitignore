@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM/
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/
+
+# Web (web/ has its own .gitignore for node_modules, .next, etc.)
+web/.env.local
+web/.data/
+web/node_modules/
+web/.next/
+web/uploads/
+
+# API keys / secrets
+*.env
+.env.*
+!web/.gitignore
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

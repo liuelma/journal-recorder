@@ -1,0 +1,82 @@
+name: JournalRecorder
+options:
+  bundleIdPrefix: com.journalrecorder
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+
+packages:
+  JournalCore:
+    path: JournalCore
+
+targets:
+  # ─── iOS App ────────────────────────────────────────────────────────────────
+  JournalRecorder:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: iOS
+    dependencies:
+      - package: JournalCore
+    info:
+      path: iOS/Info.plist
+      properties:
+        CFBundleDisplayName: Journal Recorder
+        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.0.0"
+        NSMicrophoneUsageDescription: "Journal Recorder needs microphone access to record your thoughts."
+        NSPhotoLibraryUsageDescription: "Add photos and videos to your journal entries."
+        UILaunchStoryboardName: LaunchScreen
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.journalrecorder.app
+        SWIFT_VERSION: "5.9"
+        ENABLE_HARDENED_RUNTIME: true
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Journal Recorder needs microphone access to record your thoughts."
+
+  # ─── macOS App ──────────────────────────────────────────────────────────────
+  JournalRecorderMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: macOS
+      # Reuse shared views from iOS (EntryDetailView, TagChipView, etc.)
+      - path: iOS/Views/Entries
+        excludes:
+          - SummaryListView.swift   # macOS uses its own sidebar
+      - path: iOS/Views/Settings
+      - path: iOS/Views/Recording/WaveformView.swift
+    dependencies:
+      - package: JournalCore
+    info:
+      path: macOS/Info.plist
+      properties:
+        CFBundleDisplayName: Journal Recorder
+        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.0.0"
+        NSMicrophoneUsageDescription: "Journal Recorder needs microphone access to record your thoughts."
+        LSMinimumSystemVersion: "14.0"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.journalrecorder.mac
+        SWIFT_VERSION: "5.9"
+        ENABLE_HARDENED_RUNTIME: true
+        CODE_SIGN_ENTITLEMENTS: macOS/JournalRecorderMac.entitlements
+
+  # ─── Tests ──────────────────────────────────────────────────────────────────
+  JournalCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - JournalCore/Tests/JournalCoreTests
+    dependencies:
+      - package: JournalCore
