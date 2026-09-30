@@ -31,7 +31,7 @@ Available as a **web app** (Next.js, runs locally in your browser) and a **nativ
 ## Project Structure
 
 ```
-journal recorder/
+journal recorder/           # git repo lives here (~/Desktop/journal recorder)
 ├── JournalCore/            # Shared Swift Package — all business logic
 │   └── Sources/JournalCore/
 │       ├── Models/         # JournalEntry, Bullet, Tag, ProcessingResult
@@ -42,7 +42,7 @@ journal recorder/
 │   └── Views/              # Recording, Entries, Settings
 ├── macOS/                  # macOS app target (NavigationSplitView + MenuBarExtra)
 │   └── Views/
-├── web/                    # Next.js web app
+├── web -> ~/Apps/journal-recorder   # symlink — actual files at ~/Apps/journal-recorder
 │   └── src/
 │       ├── app/            # Pages + API routes
 │       │   ├── record/     # Recording page
@@ -69,15 +69,32 @@ The web app runs entirely on your machine. No account or deployment needed.
 - OpenAI API key ([platform.openai.com/api-keys](https://platform.openai.com/api-keys))
 - Anthropic API key ([console.anthropic.com](https://console.anthropic.com))
 
-### Run locally
+### Auto-start (current setup)
+
+The web app is configured as a **pm2 background service** that starts automatically at login. No terminal needed — just open [http://localhost:3000](http://localhost:3000) in your browser.
+
+The service is managed by pm2 via the `pm2.elmaliu.plist` LaunchAgent. Useful commands:
 
 ```bash
-cd "journal recorder/web"
-npm install
-npm run dev
+pm2 status                        # check if journal-recorder is running
+pm2 logs journal-recorder         # view server logs
+pm2 restart journal-recorder      # restart after code changes
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+The web app files live at `~/Apps/journal-recorder` (symlinked as `web/` inside this repo). The Desktop repo folder, Xcode project, and git history are all unaffected.
+
+### Manual start (if needed)
+
+If you ever need to run it manually (e.g., after a fresh clone or on a different machine):
+
+```bash
+cd ~/Apps/journal-recorder        # or: cd "journal recorder/web"
+npm install
+npm run build
+npm start
+```
+
+Then open [http://localhost:3000](http://localhost:3000).
 
 ### Add API keys
 

@@ -5,6 +5,15 @@ Format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.0.1] — 2026-06-23
+
+### Changed — Infrastructure: Auto-start background service
+- **Web app relocated** — moved `web/` from `~/Desktop/journal recorder/web` to `~/Apps/journal-recorder` to work around macOS TCC privacy restrictions that block background processes from accessing the Desktop folder. A symlink at the original Desktop path keeps the Xcode project and git repository unaffected.
+- **pm2 background service** — registered the web app as a managed pm2 process (`journal-recorder`). The server now starts automatically at login via the existing `pm2.elmaliu.plist` LaunchAgent and restarts itself if it crashes. No terminal window or manual `npm run dev` needed; `http://localhost:3000` is available as soon as you log in.
+- **Production mode** — the background service runs `npm start` (Next.js production server) instead of `npm run dev`, which is faster, uses less memory, and is appropriate for a locally-hosted personal app.
+
+---
+
 ## [1.0.0] — 2026-05-27
 
 ### Added — Iteration 21: Six UX Enhancements
@@ -106,6 +115,7 @@ These iterations built the full foundation of Journal Recorder across both the w
 
 ---
 
+[1.0.1]: https://github.com/elmaliu/journal-recorder
 [1.0.0]: https://github.com/elmaliu/journal-recorder
 [0.9.0]: https://github.com/elmaliu/journal-recorder
 [0.8.3]: https://github.com/elmaliu/journal-recorder

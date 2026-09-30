@@ -18,12 +18,9 @@ DerivedData/
 .build/
 .swiftpm/xcode/
 
-# Web (web/ has its own .gitignore for node_modules, .next, etc.)
-web/.env.local
-web/.data/
-web/node_modules/
-web/.next/
-web/uploads/
+# Web app now lives in ~/Apps/journal-recorder (its own git repo).
+# `web` here is just a symlink to it.
+web
 
 # API keys / secrets
 *.env

@@ -2,6 +2,42 @@
 
 Each iteration = one conversation with Claude Code. Newest at the top.
 
+## Iteration 23 — Infrastructure: Web App Relocation & Background Service Setup
+
+### Focus
+Configured the journal recorder web app to run as an auto-starting background service, overcoming macOS TCC privacy restrictions by relocating the web folder outside the Desktop directory, and updated all documentation to reflect the new setup.
+
+### What We Built
+
+1. **Web app folder relocation** — moved `web/` from `~/Desktop/journal recorder/web` to `~/Apps/journal-recorder` to work around macOS TCC privacy restrictions that prevent background processes from accessing the Desktop folder. Created a symlink at the original Desktop path so the Xcode project, git repository, and development workflow remain unaffected.
+
+2. **pm2 background service setup** — registered the web app as a managed pm2 process named `journal-recorder`:
+   - The server now starts automatically at login via the existing `pm2.elmaliu.plist` LaunchAgent
+   - Restarts automatically if it crashes
+   - No terminal window or manual `npm run dev` needed; the web app is available at `http://localhost:3000` immediately after login
+
+3. **Production mode** — configured the background service to run `npm start` (Next.js production server) instead of `npm run dev`:
+   - Faster startup and lower memory usage
+   - Appropriate for a locally-hosted personal app running continuously in the background
+   - Binaries are pre-built and optimized
+
+4. **Updated documentation**:
+   - **CHANGELOG.md** — added new `[1.0.1] — 2026-06-23` entry at the top documenting the infrastructure changes
+   - **README.md** — updated "Getting Started — Web App" section with:
+     - New "Auto-start (current setup)" subsection explaining the pm2 service and useful commands (`pm2 status`, `pm2 logs`, `pm2 restart`)
+     - Kept "Manual start (if needed)" subsection for fresh clones or other machines
+     - Updated project structure tree to show `web -> ~/Apps/journal-recorder` as a symlink
+
+### Mistakes Found
+- None; all changes were straightforward infrastructure updates with no errors during execution.
+
+### Learnings
+- Symlinks allow the git repo to stay in one place while the actual runtime files live elsewhere, solving TCC restrictions without breaking the project structure.
+- Running Next.js in production mode as a background service significantly reduces resource usage compared to dev mode, making it suitable for continuous operation.
+- Clear documentation of both auto-start (current) and manual setup (fallback) paths helps future troubleshooting and onboarding.
+
+---
+
 ---
 ## Iteration 22 — Project Documentation & Release Preparation
 
