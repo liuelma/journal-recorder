@@ -5,6 +5,15 @@ Format inspired by [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.0.2] — 2026-09-30
+
+### Changed — Safety & maintenance cleanup
+- **Version control restored** — the web app (`~/Apps/journal-recorder`) is now its own git repo; this repo ignores the `web` symlink. Iterations 22–23 docs committed.
+- **Backups** — one-time snapshot at `~/Apps/journal-recorder/.backups/2026-09-30/` (32 entries, integrity OK, 45 audio files); added `scripts/backup.sh` (daily to iCloud Drive, keeps 14) + LaunchAgent.
+- **AI models centralized** — web: `src/lib/models.ts` (env-overridable: `JR_MODEL_SUMMARY`, `JR_MODEL_FAST`, `JR_MODEL_TRANSCRIBE`); native: `AIModels.swift`. No model changed yet.
+
+---
+
 ## [1.0.1] — 2026-06-23
 
 ### Changed — Infrastructure: Auto-start background service

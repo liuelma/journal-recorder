@@ -13,7 +13,7 @@ public final class ClaudeService {
     private init() {}
 
     private let endpoint = URL(string: "https://api.anthropic.com/v1/messages")!
-    private let model = "claude-sonnet-4-6"
+    private let model = AIModels.summary
 
     private let systemPrompt = """
     You are a personal journal assistant. Given a raw audio transcript of someone's spoken thoughts, \

@@ -107,7 +107,7 @@ public final class WhisperService {
         // model field
         append("--\(boundary)\(crlf)")
         append("Content-Disposition: form-data; name=\"model\"\(crlf)\(crlf)")
-        append("whisper-1\(crlf)")
+        append("\(AIModels.transcribe)\(crlf)")
 
         // response_format field
         append("--\(boundary)\(crlf)")
